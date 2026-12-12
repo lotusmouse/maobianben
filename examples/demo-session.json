@@ -1,0 +1,71 @@
+{
+  "format": "maobian-sessions-v1",
+  "activeId": "demo_session",
+  "sessions": [
+    {
+      "id": "demo_session",
+      "title": "演示 · 雨天听爵士",
+      "summary": "",
+      "summaryAt": 0,
+      "createdAt": 1796000000000,
+      "updatedAt": 1796000300000,
+      "messages": [
+        {
+          "id": "demo_m1",
+          "role": "user",
+          "content": "你好，今天想试试这本新手账。",
+          "ts": 1796000000000,
+          "attachments": [],
+          "toolRuns": [],
+          "reasoning": "",
+          "reasoningOpen": false,
+          "proactive": false,
+          "error": false
+        },
+        {
+          "id": "demo_m2",
+          "role": "assistant",
+          "content": "欢迎。纸是新的，字可以慢慢写。\\n\\n想先聊今天，还是先给这本手账定一个名字？",
+          "ts": 1796000010000,
+          "attachments": [],
+          "toolRuns": [],
+          "reasoning": "（这是一段演示用的思考：先让对方选一个轻一点的开始。）",
+          "reasoningOpen": false,
+          "proactive": false,
+          "error": false
+        },
+        {
+          "id": "demo_m3",
+          "role": "user",
+          "content": "帮我记住：我喜欢在雨天听爵士。",
+          "ts": 1796000200000,
+          "attachments": [],
+          "toolRuns": [],
+          "reasoning": "",
+          "reasoningOpen": false,
+          "proactive": false,
+          "error": false
+        },
+        {
+          "id": "demo_m4",
+          "role": "assistant",
+          "content": "记住了。以后下雨的时候，我会把这句话翻出来。",
+          "ts": 1796000210000,
+          "attachments": [],
+          "toolRuns": [
+            {
+              "name": "memory_add",
+              "label": "记住了",
+              "ok": true,
+              "detail": "用户喜欢在雨天听爵士"
+            }
+          ],
+          "reasoning": "",
+          "reasoningOpen": false,
+          "proactive": false,
+          "error": false
+        }
+      ]
+    }
+  ]
+}

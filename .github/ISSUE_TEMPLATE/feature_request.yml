@@ -1,0 +1,30 @@
+name: Feature request
+description: 提议一个新功能或体验改进
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题？
+      description: 先描述场景，不要直接跳到实现。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望的方案
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方案
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: 约束
+      options:
+        - label: 这个改动可以保持单文件 / 无构建
+        - label: 这个改动需要引入第三方服务或费用
+        - label: 我愿意提交 PR

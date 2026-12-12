@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# local/private data
+*.local.json
+毛边本-DeepSeek*.json
+deepseek_data-*.zip
+chat_sessions/
+chat_session_index.json
+manifest.json
+*.log
+
+# editor
+.vscode/
+.idea/

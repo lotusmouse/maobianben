@@ -1,0 +1,59 @@
+name: Bug report
+description: 报告可复现的问题
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请勿粘贴 API Key、聊天记录、个人图片或本机绝对路径。
+  - type: input
+    id: build
+    attributes:
+      label: 版本 / build
+      description: 设置 → 数据 里的 build，或 index.html 里的 BUILD 常量
+      placeholder: "build 63"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器与系统
+      placeholder: "Chrome 131 / Windows 11；或 iOS Safari 18"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开...
+        2. 点击...
+        3. 看到...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: 控制台报错（可选）
+      description: 请先删掉任何 Key、私人内容
+      render: shell
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已移除 API Key、聊天记录和个人信息
+          required: true
